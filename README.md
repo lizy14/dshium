@@ -40,6 +40,8 @@ Registry URLs are local deployment inputs through `IUM_NPM_REGISTRY`. **Organiza
 
 Read [the Windows build guide](docs/build-windows.md) and [the guarded packaged CLI guide](docs/cli.md). The build uses Node 24.21.0 and pnpm 11.28.5, checks the exact upstream commit, refuses patch conflicts and records the reviewed source inputs. Windows packaging also needs the upstream native toolchain and dependency downloads.
 
+For managed Windows devices, see the [enterprise configuration guide (中文)](docs/managed-windows.md) for approved npm registry setup, separate network paths, plugin and data handling, and policy-safe diagnostics. All organization-specific addresses remain local.
+
 ```sh
 node scripts/toolchain.mjs
 node scripts/upstream.mjs
